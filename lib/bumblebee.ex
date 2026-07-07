@@ -224,6 +224,8 @@ defmodule Bumblebee do
     "ViTForImageClassification" => {Bumblebee.Vision.Vit, :for_image_classification},
     "ViTForMaskedImageModeling" => {Bumblebee.Vision.Vit, :for_masked_image_modeling},
     "ViTModel" => {Bumblebee.Vision.Vit, :base},
+    "Wav2Vec2ForCTC" => {Bumblebee.Audio.Wav2Vec2, :for_ctc},
+    "Wav2Vec2Model" => {Bumblebee.Audio.Wav2Vec2, :base},
     "WhisperModel" => {Bumblebee.Audio.Whisper, :base},
     "WhisperForConditionalGeneration" => {Bumblebee.Audio.Whisper, :for_conditional_generation},
     # These models are just RoBERTa models, but the config will list them as XLM-RoBERTa
@@ -246,6 +248,7 @@ defmodule Bumblebee do
     "ConvNextFeatureExtractor" => Bumblebee.Vision.ConvNextFeaturizer,
     "DeiTFeatureExtractor" => Bumblebee.Vision.DeitFeaturizer,
     "ViTFeatureExtractor" => Bumblebee.Vision.VitFeaturizer,
+    "Wav2Vec2FeatureExtractor" => Bumblebee.Audio.Wav2Vec2Featurizer,
     "WhisperFeatureExtractor" => Bumblebee.Audio.WhisperFeaturizer
   }
 
@@ -259,6 +262,7 @@ defmodule Bumblebee do
     "deit" => Bumblebee.Vision.DeitFeaturizer,
     "resnet" => Bumblebee.Vision.ConvNextFeaturizer,
     "vit" => Bumblebee.Vision.VitFeaturizer,
+    "wav2vec2" => Bumblebee.Audio.Wav2Vec2Featurizer,
     "whisper" => Bumblebee.Audio.WhisperFeaturizer
   }
 

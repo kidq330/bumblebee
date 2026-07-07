@@ -77,6 +77,7 @@ defmodule Bumblebee.MixProject do
           Bumblebee.Diffusion.StableDiffusionControlNet
         ],
         Models: [
+          Bumblebee.Audio.Wav2Vec2,
           Bumblebee.Audio.Whisper,
           Bumblebee.Diffusion.ControlNet,
           Bumblebee.Diffusion.StableDiffusion.SafetyChecker,
@@ -121,6 +122,7 @@ defmodule Bumblebee.MixProject do
           Bumblebee.Vision.Vit
         ],
         Preprocessors: [
+          Bumblebee.Audio.Wav2Vec2Featurizer,
           Bumblebee.Audio.WhisperFeaturizer,
           Bumblebee.Text.PreTrainedTokenizer,
           Bumblebee.Vision.BitFeaturizer,
